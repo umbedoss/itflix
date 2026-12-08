@@ -35,7 +35,7 @@
 
 ### Profiles & Personal Cloud Backup
 - **100% Local Multi-Profile System:** Independent profiles with custom avatars, language preferences, anime toggle, **Continue Watching**, **My List**, favorites, and ratings.
-- **Optional Google Drive Backup (`Itflix-bakup`):** Sign in with Google during onboarding or in Settings to back up and restore your personal profiles, lists, and watch history automatically on app launch and every hour.
+- **Optional Backup (`Itflix-bakup`):** Sign in during onboarding or in Settings to back up and restore your personal profiles, lists, and watch history automatically on app launch and every hour.
 - **Offline Showcase:** Graceful offline mode with cached spotlight artwork and instant recovery when your connection returns.
 
 ### Automatic Updates & Zero-Setup Architecture
