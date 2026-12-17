@@ -6,7 +6,6 @@
 
 [![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/umbedoss/itflix/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS-Native%20SwiftUI-1C1C1E?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/umbedoss/itflix/releases/latest)
-[![Catalog](https://img.shields.io/badge/Catalog-11%2C000%2B%20Titles-333333?style=for-the-badge)](https://github.com/umbedoss/itflix/releases/tag/database-latest)
 
 [Download Latest Version](https://github.com/umbedoss/itflix/releases/latest) · [Latest Database Snapshot](https://github.com/umbedoss/itflix/releases/tag/database-latest) · [Report a Bug](https://github.com/umbedoss/itflix/issues/new) · [Suggest a Feature](https://github.com/umbedoss/itflix/discussions)
 
@@ -68,6 +67,6 @@
 
 ## Disclaimer & License
 
-Itflix for macOS is an independent personal project developed by **Umberto Dossena** ([@umbedoss](https://github.com/umbedoss)). Metadata and artwork are sourced via TMDB.
+Itflix for macOS is an independent personal project developed by **Umberto Dossena** ([@umbedoss](https://github.com/umbedoss)). Metadata and artwork are sourced via TMDB, TheIntroDB and other public databases.
 
 All rights reserved.
