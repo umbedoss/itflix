@@ -5,7 +5,6 @@
 **A native, fast, Liquid Glass macOS streaming & cinema hub for movies, TV shows, and anime.**
 
 [![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/umbedoss/itflix/releases/latest)
-[![Platform](https://img.shields.io/badge/macOS-Native%20SwiftUI-1C1C1E?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/umbedoss/itflix/releases/latest)
 
 [Download Latest Version](https://github.com/umbedoss/itflix/releases/latest) · [Latest Database Snapshot](https://github.com/umbedoss/itflix/releases/tag/database-latest) · [Report a Bug](https://github.com/umbedoss/itflix/issues/new) · [Suggest a Feature](https://github.com/umbedoss/itflix/discussions)
 
